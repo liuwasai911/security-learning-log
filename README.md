@@ -11,10 +11,5 @@
 - tools/      自己写的小工具
 - writeups/   CTF 与 SRC 报告
 
-## 本周（W10）
-- [x] 装好 WSL2 + Ubuntu 24.04
-- [x] 配好 Git 与 GitHub SSH key
-- [x] 建仓并写下第一篇 README
-- [ ] 查本校推免政策与绩点计算方式
-- [ ] 加入学校 CTF 战队 / 安全社团
-2026-11-15 w1 完成；linux 基础命令20
+## 作品
+- [logstat.py](tools/logstat.py) — 统计日志里出现最多的 5 个 IP
