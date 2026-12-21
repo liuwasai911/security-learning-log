@@ -12,4 +12,4 @@
 - writeups/   CTF 与 SRC 报告
 
 ## 作品
-- [logstat.py](tools/logstat.py) — 统计日志里出现最多的 5 个 IP
+- [logstat.py](tools/logstat.py) — 统计日志里出现最多的 5 个 IP.
