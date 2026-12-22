@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+bandit.txt
+result.txt
